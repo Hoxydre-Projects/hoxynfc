@@ -1,46 +1,45 @@
-<!DOCTYPE html>
-<html lang="fr">
+<!doctype html>
+<html lang='fr'>
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact : hoxynfc</title>
-<meta name="description" content="Contactez hoxynfc pour vos plaques NFC.">
-<link rel="stylesheet" href="style.css">
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Contact : demander un devis NFC | Hoxynfc</title>
+<meta name='description' content='Contactez Hoxynfc pour un devis : le formulaire ouvre votre application e-mail avec le message prêt à envoyer.'>
+<link rel='canonical' href='https://hoxydre-projects.github.io/hoxynfc/contact.html'>
+<meta property='og:type' content='website'>
+<meta property='og:locale' content='fr_FR'>
+<meta property='og:title' content='Contact Hoxynfc'>
+<meta property='og:description' content='Demandez un devis pour vos supports NFC.'>
+<meta property='og:url' content='https://hoxydre-projects.github.io/hoxynfc/contact.html'>
+<meta name='theme-color' content='#1f5f5b'>
+<script src='theme.js'></script>
+<link rel='stylesheet' href='site.css'>
 </head>
 <body>
-<header class="site-header">
-<a class="logo" href="index.html">hoxynfc</a>
-<nav>
-<a href="index.html">Accueil</a>
-<a href="a-propos.html">À propos</a>
-<a href="contact.html" aria-current="page">Contact</a>
-</nav>
-</header>
-<main>
-<section class="section narrow">
+<a class='skip' href='#contenu'>Aller au contenu</a>
+<header class='site-header'><div class='wrap bar'><a class='brand' href='index.html'>Hoxynfc</a>
+<nav aria-label='Menu principal'><ul>
+<li><a href='index.html'>Accueil</a></li>
+<li><a href='produits.html'>Produits</a></li>
+<li><a href='comment-ca-marche.html'>Comment ça marche</a></li>
+<li><a href='tarifs.html'>Tarifs</a></li>
+<li><a href='faq.html'>FAQ</a></li>
+<li><a href='contact.html' aria-current='page'>Contact</a></li>
+</ul></nav>
+<button class='theme' id='theme' type='button' aria-label='Changer de thème clair ou sombre'>◐</button></div></header>
+<main id='contenu'><div class='wrap'>
 <h1>Contact</h1>
-<p>Dites-nous ce qu'il vous faut : type de support, quantité, réseau à promouvoir.</p>
-<form action="#" method="post">
-<label for="nom">Nom</label>
-<input id="nom" name="nom" type="text" autocomplete="name">
-<label for="email">E-mail</label>
-<input id="email" name="email" type="email" autocomplete="email">
-<label for="support">Support souhaité</label>
-<select id="support" name="support">
-<option>Plaque avis Google, bleue</option>
-<option>Plaque avis Google, noire</option>
-<option>Chevalet de comptoir</option>
-<option>Plaque Instagram</option>
-</select>
-<label for="message">Message</label>
-<textarea id="message" name="message" rows="5"></textarea>
-<button class="btn" type="submit">Envoyer</button>
-<p class="note">Formulaire de démonstration : aucun message n'est envoyé.</p>
+<p class='lead'>Décrivez votre besoin : le bouton ouvre votre application e-mail avec le message prêt à envoyer.</p>
+<form action='mailto:contact@hoxynfc.example' method='post' enctype='text/plain'>
+<label>Nom<input type='text' name='Nom' autocomplete='name' required></label>
+<label>E-mail<input type='email' name='Email' autocomplete='email' required></label>
+<label>Produit<select name='Produit'><option>Carte Avis Google</option><option>Carte Instagram</option><option>Chevalet de comptoir</option><option>Je ne sais pas encore</option></select></label>
+<label>Message<textarea name='Message' rows='5' required></textarea></label>
+<button class='btn' type='submit'>Ouvrir mon e-mail</button>
+<p class='note'>Formulaire de démonstration : aucune donnée n'est envoyée par ce site.</p>
 </form>
-</section>
-</main>
-<footer class="site-footer">
-<p>hoxynfc, supports NFC pour commerces.</p>
-</footer>
+</div></main>
+<footer class='site-footer'><div class='wrap'><div><strong>Hoxynfc</strong><br>Supports NFC pour commerces. Site de démonstration.</div>
+<ul><li><a href='a-propos.html'>À propos</a></li><li><a href='faq.html'>FAQ</a></li><li><a href='contact.html'>Contact</a></li></ul></div></footer>
 </body>
 </html>
