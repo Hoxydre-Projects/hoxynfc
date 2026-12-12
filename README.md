@@ -1,3 +1,4 @@
-# HoxyNfc
-Site vitrine statique (accueil, à propos et contact) pour des cartes NFC d'avis Google. Contacts factices à remplacer.
-Adresse du site : https://hoxydre-projects.github.io/hoxynfc/
+# hoxynfc
+
+Site vitrine de plaques et chevalets NFC (avis Google, Instagram) : accueil, à propos, contact factice.
+Pages en HTML/CSS simple : `index.html`, `a-propos.html`, `contact.html`.
